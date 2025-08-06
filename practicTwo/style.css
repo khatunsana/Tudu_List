@@ -1,0 +1,85 @@
+     .conatiner{
+        background-color: #e7e9eb;
+     }
+     body{
+       background-color: #c9cccf;
+     }
+     .logo{
+        display: flex;
+        justify-content: end;
+        align-items: center;
+        padding-right: 25px;
+        gap: 2rem;
+     }
+     .logo a{
+        text-decoration: none;
+        font-size: 20px;
+        font-weight: 700;
+        position: relative;
+        bottom: 50px;
+        color: #000;
+     }   
+    img {
+    height: 90px;
+    width: 90px;
+    object-fit: contain;
+    
+}
+ 
+ h2{
+    font-size: 50px;
+ }
+ #image{
+    height: 400px;
+    width: 400px;
+    float: right;
+    position: relative;
+    bottom: 19rem;
+    right: 5rem;
+    border: 2px solid black;
+    /* border-radius: 25px 50px 75px 100px; */
+    border-radius: 50%;
+   object-fit: contain;
+ }
+ .top{
+    color: #2077ea;
+    font-size: 3rem;
+    font-weight: 700;
+ }
+ .box{
+   position: relative;
+   left: 2rem;
+ }
+ button{
+   padding: 1.5rem;
+   position: relative;
+   left: 2rem;
+   background-color: #2077ea;
+   color: #f5f5f5;
+   font-size: 20px;
+   font-weight: 400;
+   border: none;
+ }
+ footer{
+   position: relative;
+    top: 140px;
+   margin: 20px;
+   background-color: #2077ea;   
+ }
+ p{
+   color: #ffffff;
+   font-size: 20px;
+   font-weight: 600;
+ }
+ #india{
+      position: relative;
+      left: 20rem;
+ }
+ .para{
+   gap: 10rem;
+ }
+ .box2{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+ }

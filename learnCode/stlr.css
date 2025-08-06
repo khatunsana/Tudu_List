@@ -1,0 +1,42 @@
+/* .box{
+    width: 350px;
+    height: 300px;
+    border: 1px solid black;
+    overflow:scroll;
+    box-shadow: 10px 10px 10px inset;
+} */
+
+/* /* .box{
+    min-width: 100px;
+    border: 1px solid black
+
+
+/* */
+/* img{
+    width: 15%;
+    aspect-ratio: 3/2;
+    object-fit: contain;
+    mix-blend-mode: color-burn;
+    border-image: fill 0 linear-gradient(rgba(226, 226, 8, 0.2),#0620e4);
+    box-shadow: 0 0 20px red;
+    
+} */
+
+/* img{
+    width: 200px;
+    height: 200px;
+    clip-path: circle(50% at 50% 50%);
+} */
+/* .btn1{
+    background-color: aqua;
+    padding: 10px;
+    border-radius: 50%;;
+} */
+
+.para{
+    font-size: 20px;
+    font-weight: 700;
+    padding: 10px 20px ;
+    background-color: blue;
+    color: aliceblue ;
+}

@@ -1,0 +1,19 @@
+#countable{
+    font-size: 8em;
+    font-weight: 500;
+    display: block;
+    text-align: center;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.btn{
+    padding: 20px;
+    margin: 5px;
+    border-radius: 5px;
+    color: #121212;
+    background-color: aqua;
+    font-weight: 800;
+}

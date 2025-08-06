@@ -1,0 +1,224 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: content-box;
+    font-family: sans-serif;
+}
+.header{
+    width: 100%;
+    height: 80px;
+    background-color: rgb(32, 144, 241);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    margin-left: 10px;
+}
+.menu{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.menus{
+    list-style: none;
+    display: flex;
+    margin: 30px;
+    transition: all 0.3s;
+    font-size: 18px;
+}
+.menus:hover{
+    color: purple;
+    cursor: pointer;
+    font-size: 21px;
+}
+#touch{
+    padding: 10px 15px;
+    background-color: black;
+    color: aliceblue;
+    border-radius: 5px;
+    cursor: pointer;
+    list-style: none;
+    margin-right: 30px;
+}
+#touch:hover{
+    color: purple;
+}
+.bio{
+    width: 90%;
+    height: 77vh;
+    display: flex;
+    justify-content: space-around;
+    margin: auto;
+    margin-top: 65px;
+
+}
+.my-pic{
+    width: 400px;
+    height: 400px;
+    border: 1px solid black;
+    border-radius: 50%;
+    box-shadow: 10px 20px 20px rgba(0, 0, 0, 0.4) inset;
+}
+ .left{
+    font-size: 30px;
+    font-weight: 700;
+    text-align: center;
+    margin-top: 140px;
+ }
+
+ #purple{
+    color: purple;
+ }
+
+ #element{
+    color: purple;
+ }
+ p{
+    font-size: 14px;
+    font-weight: 400;
+    margin: 20px;
+ }
+ .experiance{
+    width: 100%;
+    height: 75vh;
+ }
+
+ hr{
+    width: 80%;
+    margin: auto;
+ }
+ h1{
+    font-size: 50px;
+    display: flex;
+    justify-content: center;
+    font-weight: 700;
+ }
+ .hr-lines{
+    width: 70%;
+    height: 2px;
+    background-color: black;
+    margin: auto;
+    margin-top: 70px;
+    display: flex;
+    justify-content: space-between;
+    
+ }
+ .vr-lines{
+    height: 60px;
+    width: 2px;
+    background-color: black;
+ }
+ .icons{
+    width: 50px;
+    position: relative;
+    top: -53px;
+    left: -21px;
+ }
+ .vr-role{
+    font-size: 25px;
+    font-weight: 1000;
+    width: 200px;
+    margin-top: 30px;
+    position: relative;
+    left: -50px;
+ }
+ .role{
+    color: rgb(201, 12, 201);
+     
+ }
+ .vr-desc{
+    font-size: 14px;
+    width: 200px;
+    margin-top: 20px;
+    position: relative;
+    left: -70px;
+ }
+
+ .project{
+    width: 100%;
+    height: 90vh;
+    margin-top: 30px;
+ }
+ .slider{
+    width: 80%;
+    height: 70vh;
+    background-color: black;
+    overflow: hidden;
+    position: relative;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    border-radius: 20px;
+    box-shadow: 10px 20px 15px rgba(0, 0, 0, 0.4);
+ }
+ .pr-img{
+    width: 100%;
+    object-fit: cover;
+
+ }
+ .img-container{
+    display: flex;
+    /* transform: translatex(-100%); */
+    transition: transform 0.7s;
+ }
+ .btn{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    color: aliceblue;
+    font-size: 30px;
+    opacity: 0.5;
+    cursor: pointer;
+ }
+ .prev{
+    left: 10px;
+ }
+ .next{
+    right: 10px;
+ }
+
+ .btn:hover{
+    opacity: 1;
+ }
+
+ footer{
+    width: 100%;
+    height: 20vh;
+    background-color: black;
+    margin-top: 40px;
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+ }
+
+  h3{
+    color: aliceblue;color: aliceblue;
+    font-size: 30px;
+    margin-top: 20px;
+    font-size: 40px;
+    font-weight: 700;
+ }
+
+ .media{
+    color: aliceblue;
+    font-size: 30px;
+    margin-top: 20px;
+    transition: all 0.3s;
+
+ }
+ .media:hover{
+    color: rgb(201, 12, 201);
+    font-size: 32px;
+
+ }
+ .social{
+    display: flex;
+    gap: 30px;
+ }

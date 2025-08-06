@@ -1,0 +1,42 @@
+ body{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+ }
+ .container{
+   height: 15rem;
+   width: 15rem;
+   border: 2px solid black;
+   /* background-image:url("boubl.jpg") ; */
+}
+.all-box{
+  margin-top: 10rem;
+}
+.btn{
+  height: 4.5rem;
+  width: 4.5rem;
+  /* grid-row: auto; */
+  margin: 5px 0 0 4px;
+  background-image:url("photo-1708769467674-cd1303507f6b.avif") ;
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: rgb(227, 7, 7);
+  font-size: 30px;
+  font-weight: 700;
+  border-radius: 1rem;
+
+}
+/* #para{
+  border: 2px solid black;
+  height: 4rem;
+  width: 20rem;
+  border-radius: 1rem;
+  background-color: #e38b;
+}
+#btn{
+    padding: 1rem;
+    width: 10rem;
+    margin: 6rem;
+    background-color: rgba(31, 235, 96, 0.733);
+    font-size: 20px;
+} */

@@ -1,0 +1,27 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    padding: 40px;
+    background-color: rgb(183, 186, 186);
+    min-height: 100vh;
+}
+
+.h1{
+    text-align: center;
+}
+
+.box{
+    padding: 20px;
+    margin: 30px;
+    background-color:var(--my-var);
+    --my-var:rgb(119, 255, 0);
+    
+}
+
+ .box h2{
+    margin-bottom: 20px;
+}

@@ -1,0 +1,91 @@
+ /* *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+ } */
+
+ /* .con{
+    margin: 10px;
+    
+ } */
+ /* .box{
+    background-color: red;
+    color: white;
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.box1{
+    background-color: rgb(109, 102, 102);
+    color: rgb(15, 15, 15);
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.box2
+{
+    background-color: olivedrab;
+    color: rgb(17, 16, 16);
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.box3{
+    background-color: dodgerblue;
+    color: rgb(23, 22, 22);
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.box4{
+    background-color: mediumaquamarine;
+    color: rgb(22, 21, 21);
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.box5{
+    background-color: slategray;
+    color: rgb(26, 25, 25);
+    font-size: 20px;
+    font-weight: 800;
+} */
+
+
+.header{
+    border: 1px solid red;
+    height: 620px;
+}
+
+.box{
+    height: 40px;
+    width: 200px;
+    border: 1px solid black;
+    margin: 10px;
+}
+
+.span{
+    border: 1px solid rgb(255, 0, 0);
+   display: flex;
+   
+}
+
+.line{
+  border: 1px solid blue;
+  /* display: flex;
+  justify-content: center;
+  align-items: center; */
+  
+  position:absolute;
+    left: 250px;
+    bottom: 10px;
+
+    /* bottom: 7%; */
+  /* transform: translate(-50%,-50%); */
+  
+}
+
+#line2{
+    height: 500px;
+}
+

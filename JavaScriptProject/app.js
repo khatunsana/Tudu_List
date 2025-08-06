@@ -1,0 +1,20 @@
+const data = [
+  [
+     {
+       "name":"sana",
+       "RollNo":"123",
+       "SchoolId":"1234",
+     }
+     ,{
+      "name":"sana",
+      "RollNo":"123",
+      "SchoolId":"1234",
+    },
+    {
+      "name":"sana",
+      "RollNo":"123",
+      "SchoolId":"1234",
+    }
+  ]
+]  
+console.log(data);

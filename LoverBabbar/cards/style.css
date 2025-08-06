@@ -1,0 +1,137 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+   
+}
+ 
+.Contai{
+    height: 100%;
+    width: 100%;
+    overflow-x:none;
+    background-image: linear-gradient(to top, #1c435c 0%, #e2ebf0 100%);
+    
+}
+
+.navContain{
+    width: 100vw;
+    /* background-color: rgb(47, 220, 202); */
+    background-color: #000000;
+    background-image: linear-gradient(160deg, #000000 0%, #8085d0 100%);
+
+    min-height: 60px;
+  
+}
+
+#navLis{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    list-style: none;
+    
+
+}
+
+#navIte{
+    display: flex;
+    gap: 30px;
+    
+}
+ a {
+    text-decoration: none;
+    font-size: 1.5rem;
+    color: azure;
+    font-family: cursive;
+    font-weight: 700;
+    padding: 10px;   
+}
+
+
+#navIm img{
+    height: 85px;
+    width: 85px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.border{
+    border: 1.5px solid transparent;
+    transition: all 0.1s;
+    
+}
+.border:hover {
+    border: 1.5px solid red;
+    border-radius: 50px;
+    
+}
+
+/* main*************** */
+
+.container{
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+     background-color: rgb(214, 230, 230);
+     display: flex;
+     justify-content: center;
+     align-items: center;
+}
+
+.cardContainer{
+     width: 250px;
+     height: 250px;
+     border: 2px solid black;
+     border-radius: 7px;
+     margin: 10px;
+     padding: 5px;
+     display:inline-block;
+     background-color: #000000;
+     background-image: linear-gradient(160deg, #000000 0%, #8085d0 100%);
+     
+}
+
+.cardImg img{
+    height: 190px;
+    width: 190px;
+    margin: 5px;
+    border-radius: 5px;
+    object-fit: cover;
+    background-repeat: no-repeat;
+    transition: all 0.6s 0s linear;
+    
+}
+.cardImg:hover img{
+    transform: scale(1.1);
+    cursor: pointer;
+
+}
+.cardImg{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+ #cardPara {
+    font-size: 0.7rem;
+    font-family: cursive;
+    font-weight: 600;
+    color: azure;
+    text-align: center;
+    /* padding: 5px; */
+}
+
+ /* foorter */
+
+ .foot{
+    background-color: #000000;
+    background-image: linear-gradient(160deg, #000000 0%, #8085d0 100%);
+    min-height: 60px;
+ }
+
+ .para{
+    font-size: 2rem;
+    color: #e2ebf0;
+    text-align: center;
+    padding: 10px;
+ }
